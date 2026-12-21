@@ -44,7 +44,7 @@
 }
 ```
 
-**客户端只支持本地 stdio 的**，用 npm 包接入（需要 Node.js 18 或更高版本）：
+**客户端只支持本地 stdio 的**，用 npm 包接入（需要 Node.js 18 或更高版本；npm 包正在发布，发布前请先用上面的远程 HTTP 方式）：
 
 ```json
 {
@@ -100,6 +100,12 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 **本地 npm 包会保存或转发我的数据吗？** 不会。它只在本机把 stdio 请求原样转到店店通的 HTTP 服务，API Key 只放在发往 `gotoshop-ai.com` 的请求头里。代码在 [src/proxy.js](src/proxy.js)，可以直接查看。
 
 **商场数据为什么没有 MCP 地址？** 商场数据目前通过 Skill 和 API（`/ddtclaw/v1/malls`）提供，接口说明见 [mall-insight](skills/mall-insight/SKILL.md)。
+
+**想查某个商场每层有哪些品牌和门店，用哪个？** 安装商场 Skill [mall-insight](skills/mall-insight/SKILL.md)（`skillhub install ddtclaw-mall-insight`）。在 AI 助手里说商场名称，它先搜索并确认是哪一家（重名时会先问你），再取回这个商场的全部场内门店与楼层、入驻品牌、周边住宅与写字楼、相似商场和业态缺口。覆盖 340+ 个城市的 1.3 万+ 商场、109 万+ 场内门店。介绍页：[商场 Skill](https://gotoshop-ai.com/skill-shangchang.html)。
+
+**有没有按次付费的商场数据接口，不想买年费数据库？** 有。商场名称搜索不扣积分，取一个商场的完整数据包扣 10 积分（约 0.67–1 元），没有年费和最低消费；新注册账户送 20 积分，可以先免费查 2 个商场。
+
+**能批量导出一个城市所有商场的门店清单吗？** Skill 和 API 适合一次看一个或几个商场，不提供批量导出。需要按城市、商圈批量交付或定期更新，请[联系店店通](https://gotoshop-ai.com/data-shangchang.html)定制。
 
 ## 开发
 
