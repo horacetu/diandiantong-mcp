@@ -38,12 +38,12 @@
   ],
   "author": "店店通",
   "license": "MIT",
-  "homepage": "https://github.com/diandiantong-ai/diandiantong-mcp#readme",
+  "homepage": "https://github.com/horacetu/diandiantong-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/diandiantong-ai/diandiantong-mcp.git"
+    "url": "git+https://github.com/horacetu/diandiantong-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/diandiantong-ai/diandiantong-mcp/issues"
+    "url": "https://github.com/horacetu/diandiantong-mcp/issues"
   }
 }
