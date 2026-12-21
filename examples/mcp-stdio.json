@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "ddt-catering": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diandiantong-mcp",
+        "catering"
+      ],
+      "env": {
+        "DDT_API_KEY": "你的 API Key"
+      }
+    },
+    "ddt-retail": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diandiantong-mcp",
+        "retail"
+      ],
+      "env": {
+        "DDT_API_KEY": "你的 API Key"
+      }
+    },
+    "ddt-auto-service": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diandiantong-mcp",
+        "auto-service"
+      ],
+      "env": {
+        "DDT_API_KEY": "你的 API Key"
+      }
+    },
+    "ddt-hardware-building-materials": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diandiantong-mcp",
+        "hardware-building-materials"
+      ],
+      "env": {
+        "DDT_API_KEY": "你的 API Key"
+      }
+    }
+  }
+}

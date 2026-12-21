@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "ddt-catering": {
+      "type": "http",
+      "url": "https://gotoshop-ai.com/ddtclaw/mcp/catering",
+      "headers": {
+        "Authorization": "Bearer 你的 API Key"
+      }
+    },
+    "ddt-retail": {
+      "type": "http",
+      "url": "https://gotoshop-ai.com/ddtclaw/mcp/retail",
+      "headers": {
+        "Authorization": "Bearer 你的 API Key"
+      }
+    },
+    "ddt-auto-service": {
+      "type": "http",
+      "url": "https://gotoshop-ai.com/ddtclaw/mcp/auto-service",
+      "headers": {
+        "Authorization": "Bearer 你的 API Key"
+      }
+    },
+    "ddt-hardware-building-materials": {
+      "type": "http",
+      "url": "https://gotoshop-ai.com/ddtclaw/mcp/hardware-building-materials",
+      "headers": {
+        "Authorization": "Bearer 你的 API Key"
+      }
+    }
+  }
+}

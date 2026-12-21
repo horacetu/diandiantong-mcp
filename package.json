@@ -1,0 +1,49 @@
+{
+  "name": "diandiantong-mcp",
+  "version": "0.1.0",
+  "description": "店店通门店数据 MCP 服务的本地接入工具：让支持 MCP 的 AI 助手查询餐饮、零售、汽车后市场、五金建材的品牌门店网络、开关店趋势、周边与选址数据",
+  "type": "module",
+  "bin": {
+    "diandiantong-mcp": "bin/diandiantong-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "store-data",
+    "poi",
+    "retail",
+    "restaurant",
+    "site-selection",
+    "门店数据",
+    "商场数据",
+    "选址",
+    "开关店",
+    "店店通"
+  ],
+  "author": "店店通",
+  "license": "MIT",
+  "homepage": "https://github.com/diandiantong-ai/diandiantong-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diandiantong-ai/diandiantong-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diandiantong-ai/diandiantong-mcp/issues"
+  }
+}
