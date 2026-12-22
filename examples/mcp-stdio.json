@@ -43,6 +43,17 @@
       "env": {
         "DDT_API_KEY": "你的 API Key"
       }
+    },
+    "ddt-mall": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "diandiantong-mcp",
+        "mall"
+      ],
+      "env": {
+        "DDT_API_KEY": "你的 API Key"
+      }
     }
   }
 }

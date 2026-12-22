@@ -150,10 +150,10 @@ test('turns a lost connection during a call into a tool error instead of crashin
 });
 
 test('rejects an unknown industry and lists the valid ones', () => {
-  const r = spawnSync(process.execPath, [BIN, 'mall'], { encoding: 'utf8', env: { PATH: process.env.PATH } });
+  const r = spawnSync(process.execPath, [BIN, 'hotel'], { encoding: 'utf8', env: { PATH: process.env.PATH } });
   assert.equal(r.status, 2);
   assert.equal(r.stdout, '');
-  for (const id of ['catering', 'retail', 'auto-service', 'hardware-building-materials']) {
+  for (const id of ['catering', 'retail', 'auto-service', 'hardware-building-materials', 'mall']) {
     assert.match(r.stderr, new RegExp(id));
   }
 });
@@ -175,4 +175,5 @@ test('--list prints the industries and exits cleanly', () => {
   assert.equal(r.status, 0);
   assert.match(r.stdout, /catering\s+餐饮/);
   assert.match(r.stdout, /hardware-building-materials\s+五金建材/);
+  assert.match(r.stdout, /mall\s+商场/);
 });

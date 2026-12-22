@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.horacetu/diandiantong-mcp",
+  "title": "店店通 Store & Mall Data",
+  "description": "Chinese store and shopping mall data: brand networks, openings, mall tenants, site screening",
+  "repository": {
+    "url": "https://github.com/horacetu/diandiantong-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://gotoshop-ai.com/open-platform.html",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "diandiantong-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "valueHint": "industry",
+          "description": "Which data service to connect: catering, retail, auto-service, hardware-building-materials or mall",
+          "isRequired": true,
+          "default": "mall",
+          "choices": [
+            "catering",
+            "retail",
+            "auto-service",
+            "hardware-building-materials",
+            "mall"
+          ]
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "DDT_API_KEY",
+          "description": "API key from https://gotoshop-ai.com/open-platform.html (needed for tool calls, not for listing tools)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
