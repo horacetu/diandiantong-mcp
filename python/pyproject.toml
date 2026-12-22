@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diandiantong"
+version = "0.1.0"
+description = "店店通门店数据 API 的 Python 客户端：按地区、品牌和分类查询餐饮、零售、汽车后市场、五金建材门店 POI，先免费预估条数和费用，再按条取数导出 CSV。Python client for Chinese store location (POI) data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["poi", "store-data", "store-locations", "china", "restaurant", "retail", "location-intelligence", "site-selection", "门店数据", "POI数据", "餐饮门店", "零售门店", "汽修门店", "五金建材", "选址"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Natural Language :: Chinese (Simplified)",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://gotoshop-ai.com/data-api.html"
+"门店数据定制" = "https://gotoshop-ai.com/product.html"
+"获取 API Key" = "https://gotoshop-ai.com/open-platform.html"
+Repository = "https://github.com/horacetu/diandiantong-mcp"
+
+[project.scripts]
+diandiantong = "diandiantong.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diandiantong"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
