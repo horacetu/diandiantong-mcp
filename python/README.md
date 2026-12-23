@@ -64,7 +64,7 @@ for store in client.iter_stores("catering", city="杭州市", category_1="火锅
 
 **已经有一份门店名单，想核对哪些关店了、哪些重复？** 用[门店撞库](https://gotoshop-ai.com/data-zhuangku.html)，按你的名单逐条比对。
 
-**只想知道每个省、每个城市有多少家店？** 不用写代码，[门店数量统计](https://gotoshop-ai.com/mendian/)免费公开各省和 32 个重点城市的餐饮、零售门店数。
+**只想知道每个省、每个城市有多少家店？** 不用写代码，[门店数量统计](https://gotoshop-ai.com/mendian/)免费公开各省和 32 个重点城市的餐饮、零售、汽修、五金建材门店数。
 
 **想在 AI 助手里直接问品牌开关店或商场楼层？** 用 MCP 服务，见 npm 包 [diandiantong-mcp](https://www.npmjs.com/package/diandiantong-mcp)。它按次扣积分，和本包的人民币余额分开结算。
 

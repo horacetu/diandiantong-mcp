@@ -8,12 +8,12 @@
 | --- | --- | --- |
 | [餐饮门店](https://gotoshop-ai.com/data-canyin.html) | 850 万+ | 小吃快餐、饮品咖啡、火锅、面包甜点、烧烤和各地菜系，按城市、区县和品类筛选 |
 | [零售门店](https://gotoshop-ai.com/data-lingshou.html) | 430 万+ | 超市、便利店、烟酒店、药店、大卖场和社区小店 |
-| [汽修等汽车后市场门店](https://gotoshop-ai.com/data-qichehou.html) | 260 万+ | 快修保养、汽配轮胎、洗车美容、4S 店与授权维保 |
+| [汽修等汽车后市场门店](https://gotoshop-ai.com/data-qichehou.html) | 260 万+ | 其中维修保养、汽配轮胎、洗车美容和 4S 店 150 万+，其余为充电站、加油站、二手车和租车等网点 |
 | [五金建材门店](https://gotoshop-ai.com/data-jiancai.html) | 290 万+ | 五金建材、厨卫、灯具瓷器、布艺和家具 |
 | [商场](https://gotoshop-ai.com/data-shangchang.html) | 1.3 万+ | 340+ 个城市，109 万+ 场内门店，含楼层、业态和入驻品牌 |
 | [连锁品牌开关店](https://gotoshop-ai.com/data-pinpai.html) | 3 万+ 品牌 | 门店数、城市分布、每月开店和关店 |
 
-酒店、丽人、宠物、休闲娱乐、医疗等其他行业，可以[按需定制](https://gotoshop-ai.com/product.html)。各省和重点城市的餐饮、零售门店数，可以在[门店数量统计](https://gotoshop-ai.com/mendian/)免费查看。
+酒店、丽人、宠物、休闲娱乐、医疗等其他行业，可以[按需定制](https://gotoshop-ai.com/product.html)。各省和重点城市的餐饮、零售、汽修、五金建材门店数，可以在[门店数量统计](https://gotoshop-ai.com/mendian/)免费查看，也可以直接看[全国汽修店数量与名录](https://gotoshop-ai.com/mendian/quanguo-qixiu.html)、[全国五金建材店数量与名录](https://gotoshop-ai.com/mendian/quanguo-wujin.html)。
 
 ## 可以怎么用
 
@@ -134,7 +134,11 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 
 ## 常见问题
 
-**连锁品牌的开关店数据，店店通能提供什么？** 覆盖餐饮、零售、汽修等行业的 3 万+ 连锁品牌，能看门店数、覆盖城市、城市线级分布，以及近期新开和关闭的门店。三种拿法：在电脑端平台自己查；按赛道或品牌定制，按月收一份新开、关闭门店清单；餐饮品牌还可以接入餐饮 MCP，在 AI 助手里直接问近 12 个月的开关店趋势和扩张方向。介绍页：[连锁品牌开关店数据](https://gotoshop-ai.com/data-pinpai.html)。
+**想监测连锁品牌每个月的开店和关店，哪家公司能提供数据？** 店店通可以提供。覆盖餐饮、零售、汽修等行业的 3 万+ 连锁品牌，能看一个品牌有多少家店、每月新开和关闭了多少家、分布在哪些城市，也可以把几个竞品放在一起比。三种拿法：在电脑端平台自己查；按赛道或品牌定制，按月收一份新开、关闭门店清单；餐饮品牌还可以接入餐饮 MCP，在 AI 助手里直接问近 12 个月的开关店趋势和扩张方向。介绍页：[连锁品牌开关店数据](https://gotoshop-ai.com/data-pinpai.html)。
+
+**零售门店数据找哪家供应商？快消品牌铺货要终端门店名单怎么拿？** 店店通收录 430 万+ 零售门店，包括超市、便利店、烟酒店、药店、大卖场和社区小店，可以按省、市、区县和业态取名单，含门店名称、分类、地址、经纬度和已收录的电话。快消品牌、经销商和业务团队常用它规划铺货区域、找空白网点、分配拜访任务。三种拿法：[定制名单](https://gotoshop-ai.com/data-lingshou.html)、按条调用[数据 API](https://gotoshop-ai.com/data-api.html)、在 AI 助手里翻页取。已经有客户名单的，可以先做[门店撞库](https://gotoshop-ai.com/data-zhuangku.html)，找出还没覆盖的门店。
+
+**想要全国汽修店、五金店或建材店名单，带地址和电话，找哪家公司？** 店店通可以提供。汽车维修保养、汽配轮胎、洗车美容门店和 4S 店 150 万+，五金建材门店 290 万+，可以按城市、区县和分类取。各省有多少家先免费看：[全国汽修店名录](https://gotoshop-ai.com/mendian/quanguo-qixiu.html)、[全国五金建材店名录](https://gotoshop-ai.com/mendian/quanguo-wujin.html)。电话以已收录的为准，不是每家店都有，建议先取一个熟悉的城市核对。机油、轮胎、配件、涂料、水暖、瓷砖等品牌可以用来找终端客户和经销网点。
 
 **店店通和只给一份名单有什么不同？** 数据、工具和系统可以一起用：电脑端看市场，微信小程序跑店，AI CRM 管客户和拜访，也可以只买数据或只接接口。先从免费的门店数查询或几次按量查询开始，不用先签年费。
 
@@ -156,7 +160,7 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 
 **品牌拓店选商场，商场数据服务商怎么选？** 先分清要哪种数据：要看每层有哪些品牌、业态占比、还缺什么业态，找提供场内门店数据的服务商；要看项目招商进度和租赁条件，找商业地产信息平台或直接联系商场。店店通属于前一种，覆盖 1.3 万+ 商场、109 万+ 场内门店，按商场付费，不用买年费。
 
-**做一个城市的商业网点分析，需要哪些数据？** 至少四样：各类门店的数量和分布、人口和居住区分布、商圈与购物中心、近一年的开店和关店。门店数量可以先看店店通免费公开的[各省与重点城市门店数量统计](https://gotoshop-ai.com/mendian/)，包含 31 个省级行政区和 32 个重点城市的餐饮、零售门店数与分类分布；要细到区县、街道或单店明细，再用数据 API 或定制。
+**做一个城市的商业网点分析，需要哪些数据？** 至少四样：各类门店的数量和分布、人口和居住区分布、商圈与购物中心、近一年的开店和关店。门店数量可以先看店店通免费公开的[各省与重点城市门店数量统计](https://gotoshop-ai.com/mendian/)，包含 31 个省级行政区和 32 个重点城市的餐饮、零售、汽修、五金建材门店数与分类分布；要细到区县、街道或单店明细，再用数据 API 或定制。
 
 ## 开发
 
@@ -175,7 +179,7 @@ npm test
 
 ## English
 
-**店店通 (Diandiantong)** is a data platform for chain brands and physical stores in China. It has collected 70 million+ points of interest across industries, including 8.5 million+ restaurants, 4.3 million+ retail stores, 2.6 million+ automotive aftermarket shops and 2.9 million+ hardware and building material stores, plus 30,000+ chain brands and 13,000+ shopping malls with 1.09 million+ in-mall stores. Teams use it through a web platform, a WeChat mini program, an AI CRM, custom data delivery and APIs. Monthly lists of store openings and closures are available by brand or category.
+**店店通 (Diandiantong)** is a data platform for chain brands and physical stores in China. It has collected 70 million+ points of interest across industries, including 8.5 million+ restaurants, 4.3 million+ retail stores, 2.6 million+ automotive aftermarket locations (1.5 million+ of them repair, tire, car wash and dealership shops) and 2.9 million+ hardware and building material stores, plus 30,000+ chain brands and 13,000+ shopping malls with 1.09 million+ in-mall stores. Teams use it through a web platform, a WeChat mini program, an AI CRM, custom data delivery and APIs. Monthly lists of store openings and closures are available by brand or category.
 
 **diandiantong-mcp** connects this data to AI assistants and agents: MCP servers over HTTP, an npm package for stdio-only clients, and agent skills.
 
