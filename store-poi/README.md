@@ -112,7 +112,9 @@ console.log(nearby(stores, { lng: 120.13, lat: 30.259 }, 500));
 
 **怎么做一个城市的商业网点分析？** 先用 `categories` 看行业分类，再用 `compare` 按区县统计各类门店数，除以各区常住人口得到每万人门店数，就能看出哪些区偏多、哪些区偏少。需要落到地图上时，再导出名单用经纬度画点。
 
-**想查商场里每层有哪些店，或者品牌开关店趋势？** 用 MCP 服务，见 [diandiantong-mcp](https://www.npmjs.com/package/diandiantong-mcp)。它按次扣积分，和本工具的人民币余额分开结算。
+**想看品牌每月开了多少店、关了多少店？** 用 [diandiantong-brand](https://www.npmjs.com/package/diandiantong-brand)，不登录可以先查 2 次。
+
+**想查商场里每层有哪些店？** 用 MCP 服务，见 [diandiantong-mcp](https://www.npmjs.com/package/diandiantong-mcp)。这两个按次扣积分，和本工具的人民币余额分开结算。
 
 **用 Python 怎么取？** 安装 [diandiantong](https://pypi.org/project/diandiantong/)，接口和计费相同。
 

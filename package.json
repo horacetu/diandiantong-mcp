@@ -1,6 +1,6 @@
 {
   "name": "diandiantong-mcp",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "mcpName": "io.github.horacetu/diandiantong-mcp",
   "description": "店店通：线下门店与连锁品牌数据平台，累计收录 7,000 万+ 全行业 POI、3 万+ 连锁品牌、1.3 万+ 商场。用 MCP 服务在 AI 助手里查品牌开关店、门店分布、商场楼层与选址数据。MCP server for chain store openings and closures, store networks and shopping mall tenants in China.",
   "type": "module",
