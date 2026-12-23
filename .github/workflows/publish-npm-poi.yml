@@ -1,0 +1,52 @@
+# 推送 poi-v<版本> 标签后，把 store-poi 目录发布成 npm 包 diandiantong-poi。
+# 身份由 npm 的 Trusted Publisher 核验，仓库里不存任何令牌。
+name: publish-npm-poi
+
+on:
+  push:
+    tags: ["poi-v*"]
+
+permissions: {}
+
+concurrency:
+  group: publish-npm-poi
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: 标签、版本和 main 分支必须一致
+        run: |
+          test "$GITHUB_REF_NAME" = "poi-v$(node -p "require('./store-poi/package.json').version")"
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm test
+        working-directory: store-poi
+
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm publish --ignore-scripts --access public
+        working-directory: store-poi
