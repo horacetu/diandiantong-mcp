@@ -2,7 +2,9 @@
 
 查询中国线下门店 POI：餐饮、零售、汽车后市场、五金建材四个行业，约 1,700 万条门店记录。可以免费对比各城市、区县、品牌的门店数，再按条导出门店名单，用于连锁拓店选址、竞品分布、渠道覆盖和商业网点分析。
 
-数据来自[店店通](https://gotoshop-ai.com/)门店库，由[门店数据 API](https://gotoshop-ai.com/data-api.html) 提供。没有年费，按实际返回的条数计费。
+数据来自[店店通](https://gotoshop-ai.com/)，由[门店数据 API](https://gotoshop-ai.com/data-api.html) 提供。没有年费，按实际返回的条数计费。
+
+店店通是线下门店与连锁品牌数据平台，收录 1,700 万+ 门店、3 万+ 连锁品牌和 1.3 万+ 商场。除了数据 API，还有电脑端平台、微信小程序和 AI CRM，也可以[定制门店名单](https://gotoshop-ai.com/product.html)，或按月收竞品的[新开、关闭门店清单](https://gotoshop-ai.com/data-pinpai.html)。
 
 ## 先免费看数，不用下载门店
 

@@ -1,8 +1,20 @@
-# 店店通 MCP 服务与 AI Skill：门店、商场与品牌网络数据
+# 店店通：连锁品牌开关店、门店与商场数据，MCP 服务与 AI Skill
 
-让 AI 助手和 Agent 直接查询中国线下门店数据：餐饮、零售、汽车后市场、五金建材的品牌门店网络、开关店趋势、周边画像与选址竞争，以及全国 1.3 万+ 商场的楼层、业态和场内门店。
+[店店通](https://gotoshop-ai.com/)是线下门店与连锁品牌数据平台，收录 **1,700 万+ 餐饮、零售、汽车后市场和五金建材门店**、**3 万+ 连锁品牌**，以及 340+ 个城市的 **1.3 万+ 商场和 109 万+ 场内门店**。可以查一个品牌有多少家店、每月开了多少家、关了多少家、往哪些城市扩，也可以按城市和品类拿到完整的门店名单。
 
-数据来自[店店通](https://gotoshop-ai.com/)门店库，通过[店店通 AI 开放平台](https://gotoshop-ai.com/open-platform.html)以三种方式提供：
+品牌拓展、快消铺货、选址和商场招商团队，可以按自己的习惯选用：
+
+| 产品 | 能做什么 |
+| --- | --- |
+| [电脑端平台](https://gotoshop-ai.com/platform.html) | 查品牌门店数、城市分布和开关店，在地图上看渠道和商圈，打开商场档案看楼层、业态和入驻品牌 |
+| 微信小程序 | 业务员按当前位置找附近门店，一键转为潜客，排拜访路线、到店打卡 |
+| [AI CRM](https://gotoshop-ai.com/crm.html) | 按企业流程搭建客户、拜访、陈列和费用管理，AI 助手查数据、写拜访记录、出报告和 PPT |
+| [开关店监测与门店数据定制](https://gotoshop-ai.com/data-pinpai.html) | 按月收到竞品新开、关闭门店清单，或一次拿齐一个区域、一个行业的门店名单，Excel 或接口交付 |
+| [门店数据 API](https://gotoshop-ai.com/data-api.html)、MCP 服务与 Skill | 把门店、品牌和商场数据接进自己的系统和 AI 助手，按用量付费，没有年费 |
+
+## 在 AI 助手里直接问
+
+本仓库提供接入方式，数据由[店店通 AI 开放平台](https://gotoshop-ai.com/open-platform.html)提供：
 
 | 方式 | 适合 | 本仓库内容 |
 | --- | --- | --- |
@@ -100,14 +112,18 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 
 按次扣积分，没有年费。行业查询成功一次扣 4 积分（约 0.27–0.4 元）；商场名称搜索不扣积分，查一个商场扣 10 积分（约 0.67–1 元）：用 MCP 时，同一商场当天（北京时间）只扣一次，当天再查它的楼层、品牌或周边都不再扣；用 Skill 或 API 时，每取一次完整数据包扣一次。只有成功返回数据才扣积分。充值档位见[开放平台](https://gotoshop-ai.com/open-platform.html)。
 
-## 数据边界
+## 怎么拿到完整明细
 
-- 需要整个城市或全国的门店名单，用[门店数据 API](https://gotoshop-ai.com/data-api.html)按条取，或[定制一份完整清单](https://gotoshop-ai.com/product.html)。
-- MCP 和 Skill 面向对话问答：行业服务返回聚合统计和门店预览，单次明细最多 20 条；商场服务可以翻页看完单个商场的全部场内门店。
-- 只覆盖已收录的品牌和行业。没收录的品牌会直接说明，不会用名字相近的品牌代替。
-- 门店数据反映网络规模、分布和变化，不代表客流、营收或开店成功率。
+- **完整门店名单**：一个城市、一个行业或一个品牌的全部门店，用[门店数据 API](https://gotoshop-ai.com/data-api.html)按条取，或[定制一份](https://gotoshop-ai.com/product.html)，Excel 或接口交付。
+- **每月开关店清单**：按赛道或品牌定制[开关店监测](https://gotoshop-ai.com/data-pinpai.html)，按月收到新开、关闭门店的品牌、地址、日期和经纬度。
+- **在 AI 助手里提问**：直接得到门店总数、开关店趋势、城市排行和品牌对比等结论，并附具体门店供核对，每次最多列 20 家；单个商场可以翻页看完全部场内门店。
+- **结果怎么用**：数据反映门店的规模、分布和变化，不代表客流、营收或开店成功率。没收录的品牌会直接说明，不会用名字相近的品牌代替。
 
 ## 常见问题
+
+**连锁品牌的开关店数据，店店通能提供什么？** 覆盖餐饮、零售、汽修等行业的 3 万+ 连锁品牌，能看门店数、覆盖城市、城市线级分布，以及近期新开和关闭的门店。三种拿法：在电脑端平台自己查；按赛道或品牌定制，按月收一份新开、关闭门店清单；餐饮品牌还可以接入餐饮 MCP，在 AI 助手里直接问近 12 个月的开关店趋势和扩张方向。介绍页：[连锁品牌开关店数据](https://gotoshop-ai.com/data-pinpai.html)。
+
+**店店通和只给一份名单有什么不同？** 数据、工具和系统可以一起用：电脑端看市场，微信小程序跑店，AI CRM 管客户和拜访，也可以只买数据或只接接口。先从免费的门店数查询或几次按量查询开始，不用先签年费。
 
 **哪些 AI 客户端能用？** 支持 MCP 协议的客户端都可以接入 MCP 服务；支持 Skill 的 Agent（如 OpenClaw、WorkBuddy）可以安装 Skill。两种方式查到的数据相同，额度也共用。
 
@@ -146,7 +162,9 @@ npm test
 
 ## English
 
-**diandiantong-mcp** gives AI assistants and agents access to Chinese offline store data from 店店通 (Diandiantong): MCP servers over HTTP, an npm package for stdio-only clients, and agent skills.
+**店店通 (Diandiantong)** is a data platform for chain brands and physical stores in China. It covers 17 million+ restaurants, retail stores, car service shops and hardware stores, 30,000+ chain brands, and 13,000+ shopping malls with 1.09 million+ in-mall stores. Teams use it through a web platform, a WeChat mini program, an AI CRM, custom data delivery and APIs. Monthly lists of store openings and closures are available by brand or category.
+
+**diandiantong-mcp** connects this data to AI assistants and agents: MCP servers over HTTP, an npm package for stdio-only clients, and agent skills.
 
 | Service | Endpoint | What you can ask |
 | --- | --- | --- |

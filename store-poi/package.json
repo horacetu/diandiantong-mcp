@@ -1,7 +1,7 @@
 {
   "name": "diandiantong-poi",
-  "version": "0.1.1",
-  "description": "店店通门店 POI 数据工具：按城市、区县、品牌和分类查询中国餐饮、零售、汽车后市场、五金建材门店，免费对比各城市门店数，按条导出 CSV，用于连锁拓店选址。Store POI data API client and CLI for China.",
+  "version": "0.1.2",
+  "description": "店店通门店 POI 数据工具，覆盖 1,700 万+ 门店：按城市、区县、品牌和分类查询中国餐饮、零售、汽车后市场、五金建材门店，免费对比各城市门店数，按条导出 CSV，用于连锁拓店选址。Store POI data API client and CLI for China.",
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",

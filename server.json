@@ -2,18 +2,18 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.horacetu/diandiantong-mcp",
   "title": "店店通 Store & Mall Data",
-  "description": "Chinese store and shopping mall data: brand networks, openings, mall tenants, site screening",
+  "description": "China retail data: 17M+ stores, 30K+ chain brands, 13K+ malls. Openings, closures, tenants, sites",
   "repository": {
     "url": "https://github.com/horacetu/diandiantong-mcp",
     "source": "github"
   },
   "websiteUrl": "https://gotoshop-ai.com/open-platform.html",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "diandiantong-mcp",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
