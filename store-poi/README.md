@@ -4,9 +4,9 @@
 
 数据来自[店店通](https://gotoshop-ai.com/)，由[门店数据 API](https://gotoshop-ai.com/data-api.html) 提供。没有年费，按实际返回的条数计费。
 
-店店通是线下门店与连锁品牌数据平台，收录 1,700 万+ 门店、3 万+ 连锁品牌和 1.3 万+ 商场。除了数据 API，还有电脑端平台、微信小程序和 AI CRM，也可以[定制门店名单](https://gotoshop-ai.com/product.html)，或按月收竞品的[新开、关闭门店清单](https://gotoshop-ai.com/data-pinpai.html)。
+店店通是线下门店与连锁品牌数据平台，累计收录 7,000 万+ 全行业 POI 数据、3 万+ 连锁品牌和 1.3 万+ 商场。除了数据 API，还有电脑端平台、微信小程序和 AI CRM，也可以[定制门店名单](https://gotoshop-ai.com/product.html)，或按月收竞品的[新开、关闭门店清单](https://gotoshop-ai.com/data-pinpai.html)。
 
-用数据 API 可以查到的门店数（2026 年 12 月）：
+其中四个行业约 1,700 万家门店，可以直接用数据 API 查询（2026 年 12 月）：
 
 | 行业 | 门店数 | 常用分类 |
 | --- | --- | --- |

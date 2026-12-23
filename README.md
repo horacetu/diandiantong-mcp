@@ -1,32 +1,28 @@
-# 店店通：连锁品牌开关店、门店与商场数据，MCP 服务与 AI Skill
+# 店店通：线下门店与连锁品牌数据，MCP 服务与 AI Skill
 
-[店店通](https://gotoshop-ai.com/)是线下门店与连锁品牌数据平台，收录 **1,700 万+ 餐饮、零售、汽车后市场和五金建材门店**、**3 万+ 连锁品牌**，以及 340+ 个城市的 **1.3 万+ 商场和 109 万+ 场内门店**。可以查一个品牌有多少家店、每月开了多少家、关了多少家、往哪些城市扩，也可以按城市和品类拿到完整的门店名单。
+[店店通](https://gotoshop-ai.com/)是线下门店与连锁品牌数据平台，累计收录 **7,000 万+ 全行业 POI 数据**、**3 万+ 连锁品牌**和 **1.3 万+ 商场**。可以查一个品牌有多少家店、每月开了多少家、关了多少家、往哪些城市扩，也可以按城市和行业拿到完整的门店名单。
 
 ## 店店通有多少门店数据
 
-截至 2026 年 12 月，共收录 1,700 万+ 门店，分行业如下：
-
-| 行业 | 收录数量 | 主要类型 |
+| 主要行业 | 收录数量 | 可以查什么 |
 | --- | --- | --- |
-| [餐饮门店](https://gotoshop-ai.com/data-canyin.html) | 850 万+ | 小吃快餐 310 万+、饮品店 57 万+、火锅 46 万+、面包甜点 40 万+、烧烤烤串 35 万+、咖啡店 15 万+，以及各地菜系 |
-| [零售门店](https://gotoshop-ai.com/data-lingshou.html) | 430 万+ | 超市 130 万+、便利店 68 万+、烟酒店 66 万+、药店 60 万+、大卖场 13 万+、社区小店 94 万+ |
-| [汽车后市场门店](https://gotoshop-ai.com/data-qichehou.html) | 260 万+ | 快修保养 90 万+、汽配轮胎 36 万+、洗车美容 22 万+、4S 店与授权维保 3 万+，以及其他汽车服务 |
-| [五金建材门店](https://gotoshop-ai.com/data-jiancai.html) | 290 万+ | 五金建材店 170 万+、布艺 26 万+、厨卫 23 万+、灯具瓷器 21 万+、家具 17 万+ |
-| [商场](https://gotoshop-ai.com/data-shangchang.html) | 1.3 万+ | 340+ 个城市，场内门店 109 万+，含楼层和业态 |
-| [连锁品牌](https://gotoshop-ai.com/data-pinpai.html) | 3 万+ | 门店数、城市分布、每月开店和关店 |
+| [餐饮门店](https://gotoshop-ai.com/data-canyin.html) | 850 万+ | 小吃快餐、饮品咖啡、火锅、面包甜点、烧烤和各地菜系，按城市、区县和品类筛选 |
+| [零售门店](https://gotoshop-ai.com/data-lingshou.html) | 430 万+ | 超市、便利店、烟酒店、药店、大卖场和社区小店 |
+| [汽修等汽车后市场门店](https://gotoshop-ai.com/data-qichehou.html) | 260 万+ | 快修保养、汽配轮胎、洗车美容、4S 店与授权维保 |
+| [五金建材门店](https://gotoshop-ai.com/data-jiancai.html) | 290 万+ | 五金建材、厨卫、灯具瓷器、布艺和家具 |
+| [商场](https://gotoshop-ai.com/data-shangchang.html) | 1.3 万+ | 340+ 个城市，109 万+ 场内门店，含楼层、业态和入驻品牌 |
+| [连锁品牌开关店](https://gotoshop-ai.com/data-pinpai.html) | 3 万+ 品牌 | 门店数、城市分布、每月开店和关店 |
 
-各省和重点城市的餐饮、零售门店数，可以在[门店数量统计](https://gotoshop-ai.com/mendian/)免费查看。
+酒店、丽人、宠物、休闲娱乐、医疗等其他行业，可以[按需定制](https://gotoshop-ai.com/product.html)。各省和重点城市的餐饮、零售门店数，可以在[门店数量统计](https://gotoshop-ai.com/mendian/)免费查看。
 
 ## 可以怎么用
-
-品牌拓展、快消铺货、选址和商场招商团队，可以按自己的习惯选用：
 
 | 产品 | 能做什么 |
 | --- | --- |
 | [电脑端平台](https://gotoshop-ai.com/platform.html) | 查品牌门店数、城市分布和开关店，在地图上看渠道和商圈，打开商场档案看楼层、业态和入驻品牌 |
 | 微信小程序 | 业务员按当前位置找附近门店，一键转为潜客，排拜访路线、到店打卡 |
-| [AI CRM](https://gotoshop-ai.com/crm.html) | 按企业流程搭建客户、拜访、陈列和费用管理，AI 助手查数据、写拜访记录、出报告和 PPT |
-| [开关店监测与门店数据定制](https://gotoshop-ai.com/data-pinpai.html) | 按月收到竞品新开、关闭门店清单，或一次拿齐一个区域、一个行业的门店名单，Excel 或接口交付 |
+| [AI CRM](https://gotoshop-ai.com/crm.html) | 按企业流程管理客户、拜访、陈列和费用，AI 助手查数据、写拜访记录、出报告和 PPT |
+| [数据定制](https://gotoshop-ai.com/product.html) | 一个区域或一个行业的完整门店名单，竞品每月新开、关闭门店清单，Excel 或接口交付 |
 | [门店数据 API](https://gotoshop-ai.com/data-api.html)、MCP 服务与 Skill | 把门店、品牌和商场数据接进自己的系统和 AI 助手，按用量付费，没有年费 |
 
 ## 在 AI 助手里直接问
@@ -179,7 +175,7 @@ npm test
 
 ## English
 
-**店店通 (Diandiantong)** is a data platform for chain brands and physical stores in China. It covers 17 million+ stores: 8.5 million+ restaurants, 4.3 million+ retail stores, 2.6 million+ automotive aftermarket shops and 2.9 million+ hardware and building material stores. It also covers 30,000+ chain brands and 13,000+ shopping malls with 1.09 million+ in-mall stores. Teams use it through a web platform, a WeChat mini program, an AI CRM, custom data delivery and APIs. Monthly lists of store openings and closures are available by brand or category.
+**店店通 (Diandiantong)** is a data platform for chain brands and physical stores in China. It has collected 70 million+ points of interest across industries, including 8.5 million+ restaurants, 4.3 million+ retail stores, 2.6 million+ automotive aftermarket shops and 2.9 million+ hardware and building material stores, plus 30,000+ chain brands and 13,000+ shopping malls with 1.09 million+ in-mall stores. Teams use it through a web platform, a WeChat mini program, an AI CRM, custom data delivery and APIs. Monthly lists of store openings and closures are available by brand or category.
 
 **diandiantong-mcp** connects this data to AI assistants and agents: MCP servers over HTTP, an npm package for stdio-only clients, and agent skills.
 
