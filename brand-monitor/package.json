@@ -1,0 +1,56 @@
+{
+  "name": "diandiantong-brand",
+  "version": "0.1.0",
+  "description": "店店通连锁品牌门店监测：查品牌每月开店数、关店数、净增和在营门店数，对比竞品，看哪些城市在扩张或收缩，免登录可试查。Monthly store openings and closures of chain brands in China, CLI and Node.js client.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "diandiantong-brand": "bin/diandiantong-brand.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "store-openings",
+    "store-closures",
+    "store-opening-closing-data",
+    "chain-stores",
+    "brand-monitoring",
+    "competitor-monitoring",
+    "retail-data",
+    "restaurant-data",
+    "china",
+    "开关店",
+    "开店数据",
+    "关店数据",
+    "开关店监测",
+    "品牌门店监测",
+    "连锁品牌",
+    "连锁品牌门店数据",
+    "竞品监测",
+    "餐饮连锁",
+    "拓店",
+    "店店通"
+  ],
+  "author": "店店通",
+  "license": "MIT",
+  "homepage": "https://github.com/horacetu/diandiantong-mcp/tree/main/brand-monitor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/horacetu/diandiantong-mcp.git",
+    "directory": "brand-monitor"
+  },
+  "bugs": {
+    "url": "https://github.com/horacetu/diandiantong-mcp/issues"
+  }
+}
