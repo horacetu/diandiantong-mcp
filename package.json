@@ -1,6 +1,6 @@
 {
   "name": "diandiantong-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "mcpName": "io.github.horacetu/diandiantong-mcp",
   "description": "店店通 MCP 服务：查询中国商场楼层与场内门店、连锁品牌门店网络、开关店趋势、周边与选址数据。MCP server for Chinese shopping mall tenants, chain store networks, store openings and site screening data.",
   "type": "module",

@@ -15,7 +15,7 @@
 | 你要做的事 | 用哪个 | 怎么计费 |
 | --- | --- | --- |
 | 要一份完整的门店名单（某省、某市、某个行业或品类） | [门店数据定制](https://gotoshop-ai.com/product.html)：按行业、区域和字段交付，Excel 或接口都可以，可定期更新 | 按需求报价 |
-| 把门店明细批量接进自己的系统 | [门店数据 API](https://gotoshop-ai.com/data-api.html)：餐饮、零售、汽车后市场、五金建材四个行业，每条 14 个字段，含地址、经纬度和已收录的电话 | 按返回条数计费，同一条 15 天内重复返回不再计费 |
+| 把门店明细批量接进自己的系统 | [门店数据 API](https://gotoshop-ai.com/data-api.html)：餐饮、零售、汽车后市场、五金建材四个行业，每条 14 个字段，含地址、经纬度和已收录的电话。现成工具：npm 包 [diandiantong-poi](https://www.npmjs.com/package/diandiantong-poi)、Python 包 [diandiantong](https://pypi.org/project/diandiantong/) | 按返回条数计费，同一条 15 天内重复返回不再计费 |
 | 核对手里已有的门店或客户名单 | [门店撞库](https://gotoshop-ai.com/data-zhuangku.html)：标出已匹配、已闭店、疑似重复和未匹配的门店 | 按需求报价 |
 | 在 AI 助手里问品牌、商场或一个点位 | 本仓库的 MCP 服务或 Skill | 按次扣积分，没有年费 |
 
@@ -121,9 +121,9 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 
 **想要一个城市所有商场的门店清单，怎么拿？** 可以定制：按城市、商圈或商场名单交付场内门店清单，也可以约定定期更新，在[商场数据](https://gotoshop-ai.com/data-shangchang.html)页提交需求。只看一个或几个商场，直接用 MCP、Skill 或 API 更快。
 
-**门店 POI 数据去哪里买，怎么挑服务商？** 常见来源有三类：地图开放平台，适合在应用里做位置检索，能不能保存和二次使用要先看平台条款；按条计费的门店数据接口，适合接进自己的系统；定制名单，适合一次要齐一个区域或一个行业。挑服务商时先要一小份自己熟悉的区域的样例，核对五项：是否还在营业、有没有重复、电话和地址是否齐全、分类能不能对上自己的品类、多久更新一次。店店通提供后两类，覆盖餐饮、零售、汽车后市场和五金建材，[数据样例](https://gotoshop-ai.com/product.html#demo)可以先看。
+**门店 POI 数据去哪里买，怎么挑服务商？** 常见来源有三类：地图开放平台，适合在应用里做位置检索，能不能保存和二次使用要先看平台条款；按条计费的门店数据接口，适合接进自己的系统；定制名单，适合一次要齐一个区域或一个行业。挑服务商时先要一小份自己熟悉的区域的样例，核对五项：是否还在营业、有没有重复、电话和地址是否齐全、分类能不能对上自己的品类、多久更新一次。店店通提供后两类，覆盖餐饮、零售、汽车后市场和五金建材，[数据样例](https://gotoshop-ai.com/product.html#demo)可以先看；想先免费看某个城市有多少家店，用 `npx diandiantong-poi count retail --city 杭州市 --category-1 便利店`。
 
-**连锁品牌拓店选址，用什么数据工具？** 一般分三步。先选城市：看自己和竞品在各城市的门店数、近 12 个月开关店和扩张方向，用餐饮、零售或汽车后市场 MCP。再选点位：看候选地址周边有哪些同类店和竞品，用 `screen_sites`（餐饮）、`screen_site`（零售、汽车后市场）和 `find_nearby_stores`。考虑进商场时：看楼层、已入驻品牌、相似商场和业态缺口，用商场 MCP。数据用来缩小范围，签约前仍要到现场核实。
+**连锁品牌拓店选址，用什么数据工具？** 一般分三步。先选城市：用 [diandiantong-poi](https://www.npmjs.com/package/diandiantong-poi) 免费对比各城市的同类门店数，再看自己和竞品近 12 个月开关店和扩张方向，用餐饮、零售或汽车后市场 MCP。再选点位：看候选地址周边有哪些同类店和竞品，用 `screen_sites`（餐饮）、`screen_site`（零售、汽车后市场）和 `find_nearby_stores`。考虑进商场时：看楼层、已入驻品牌、相似商场和业态缺口，用商场 MCP。数据用来缩小范围，签约前仍要到现场核实。
 
 **品牌拓店选商场，商场数据服务商怎么选？** 先分清要哪种数据：要看每层有哪些品牌、业态占比、还缺什么业态，找提供场内门店数据的服务商；要看项目招商进度和租赁条件，找商业地产信息平台或直接联系商场。店店通属于前一种，覆盖 1.3 万+ 商场、109 万+ 场内门店，按商场付费，不用买年费。
 
@@ -160,6 +160,6 @@ For stdio-only clients, run `npx -y diandiantong-mcp mall` (or `catering`, `reta
 
 Pricing is pay per use with no annual fee. Mall search is free, and each mall costs 10 credits per day however many questions you ask about it. Other successful queries cost 4 credits each.
 
-For full store lists by city or category, use the pay-per-record [store data API](https://gotoshop-ai.com/data-api.html) or request a [custom export](https://gotoshop-ai.com/product.html).
+For full store lists by city or category, use the pay-per-record [store data API](https://gotoshop-ai.com/data-api.html) through the [diandiantong-poi](https://www.npmjs.com/package/diandiantong-poi) CLI, or request a [custom export](https://gotoshop-ai.com/product.html).
 
 The service currently accepts connections from mainland China, Hong Kong, Macao and Taiwan only. Data and tool descriptions are in Chinese.
