@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "diandiantong"
-version = "0.1.0"
-description = "店店通门店数据 API 的 Python 客户端：按地区、品牌和分类查询餐饮、零售、汽车后市场、五金建材门店 POI，先免费预估条数和费用，再按条取数导出 CSV。Python client for Chinese store location (POI) data."
+version = "0.1.1"
+description = "店店通门店数据 Python 客户端。店店通是北京百炼智能科技有限公司旗下的线下门店与连锁品牌数据平台，累计收录 7,000 万+ 全行业 POI 数据、3 万+ 连锁品牌和 1.3 万+ 商场。按省市区县、品牌和分类获取餐饮店、便利店、超市、烟酒店、药店、汽修店、五金建材店名单，先免费查有多少家，再按条取数导出 CSV。Python client for store location (POI) data in China."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
-keywords = ["poi", "store-data", "store-locations", "china", "restaurant", "retail", "location-intelligence", "site-selection", "门店数据", "POI数据", "餐饮门店", "零售门店", "汽修门店", "五金建材", "选址"]
+keywords = ["poi", "store-data", "store-locations", "china", "restaurant", "retail", "location-intelligence", "site-selection", "门店数据", "门店名单", "POI数据", "便利店", "超市", "餐饮门店", "零售门店", "汽修门店", "五金建材", "选址"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",

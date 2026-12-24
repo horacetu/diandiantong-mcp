@@ -2,5 +2,5 @@
 
 from .client import FIELDS, INDUSTRIES, Client, DiandiantongError
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["Client", "DiandiantongError", "FIELDS", "INDUSTRIES", "__version__"]
