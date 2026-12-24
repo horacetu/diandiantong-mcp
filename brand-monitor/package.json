@@ -1,6 +1,6 @@
 {
   "name": "diandiantong-brand",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "店店通连锁品牌门店监测：查品牌每月开店数、关店数、净增和在营门店数，对比竞品，看哪些城市在扩张或收缩，免登录可试查。Monthly store openings and closures of chain brands in China, CLI and Node.js client.",
   "type": "module",
   "main": "src/index.js",
