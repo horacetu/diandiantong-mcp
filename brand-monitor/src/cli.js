@@ -27,7 +27,7 @@ stores 条件： --event open|close|reopen|all  --province --city --district
   diandiantong-brand compare 瑞幸咖啡,库迪咖啡
   diandiantong-brand stores 瑞幸咖啡 --city 杭州市 --start 2026-10 --end 2026-10
 
-不登录可以先查 2 次。连接账号后每次查询 ${POINTS_PER_QUERY} 积分，新账号送 20 积分；没有取得数据不扣。
+不登录可以先查 5 次。连接账号后每次查询 ${POINTS_PER_QUERY} 积分，新账号送 20 积分；没有取得数据不扣。
 `;
 const text = { type: 'string' };
 const OPTIONS = {

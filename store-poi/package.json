@@ -1,6 +1,6 @@
 {
   "name": "diandiantong-poi",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "店店通门店名单与 POI 数据工具，1,700 万+ 门店：按城市、区县、品牌和分类查餐饮、零售（便利店、超市、药店）、汽修、五金建材门店，带地址和电话，免费对比门店数，按条导出 CSV，用于铺货和拓店选址。Store POI data and store lists for China.",
   "type": "module",
   "main": "src/index.js",

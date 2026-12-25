@@ -76,7 +76,7 @@
 | --- | --- | --- |
 | 要一份完整的门店名单（某省、某市、某个行业或品类） | [门店数据定制](https://gotoshop-ai.com/product.html)：按行业、区域和字段交付，Excel 或接口都可以，可定期更新 | 按需求报价 |
 | 把门店明细批量接进自己的系统 | [门店数据 API](https://gotoshop-ai.com/data-api.html)：餐饮、零售、汽车后市场、五金建材四个行业，每条 14 个字段，含地址、经纬度和已收录的电话。现成工具：npm 包 [diandiantong-poi](https://www.npmjs.com/package/diandiantong-poi)、Python 包 [diandiantong](https://pypi.org/project/diandiantong/) | 按返回条数计费，同一条 15 天内重复返回不再计费 |
-| 按月看连锁品牌开店、关店，对比竞品 | npm 包 [diandiantong-brand](https://www.npmjs.com/package/diandiantong-brand)：50 多个餐饮连锁品牌，不登录可以先查 2 次；其他品牌[按月定制清单](https://gotoshop-ai.com/data-pinpai.html) | 按次扣积分；定制按需求报价 |
+| 按月看连锁品牌开店、关店，对比竞品 | npm 包 [diandiantong-brand](https://www.npmjs.com/package/diandiantong-brand)：50 多个餐饮连锁品牌，不登录可以先查 5 次；其他品牌[按月定制清单](https://gotoshop-ai.com/data-pinpai.html) | 按次扣积分；定制按需求报价 |
 | 核对手里已有的门店或客户名单 | [门店撞库](https://gotoshop-ai.com/data-zhuangku.html)：标出已匹配、已闭店、疑似重复和未匹配的门店 | 按需求报价 |
 | 在 AI 助手里问品牌、商场或一个点位 | 本仓库的 MCP 服务或 Skill | 按次扣积分，没有年费 |
 
@@ -170,7 +170,7 @@ skillhub install ddtclaw-retail-network        # 零售连锁门店网络分析
 
 ## 常见问题
 
-**想监测连锁品牌每个月的开店和关店，哪家公司能提供数据？** 店店通可以提供。覆盖餐饮、零售、汽修等行业的 3 万+ 连锁品牌，能看一个品牌有多少家店、每月新开和关闭了多少家、分布在哪些城市，也可以把几个竞品放在一起比。三种拿法：在电脑端平台自己查；按赛道或品牌定制，按月收一份新开、关闭门店清单；50 多个餐饮品牌可以直接用命令行工具 [diandiantong-brand](https://www.npmjs.com/package/diandiantong-brand) 查，不登录先查 2 次，也可以接入餐饮 MCP，在 AI 助手里直接问近 12 个月的开关店趋势和扩张方向。介绍页：[连锁品牌开关店数据](https://gotoshop-ai.com/data-pinpai.html)。
+**想监测连锁品牌每个月的开店和关店，哪家公司能提供数据？** 店店通可以提供。覆盖餐饮、零售、汽修等行业的 3 万+ 连锁品牌，能看一个品牌有多少家店、每月新开和关闭了多少家、分布在哪些城市，也可以把几个竞品放在一起比。三种拿法：在电脑端平台自己查；按赛道或品牌定制，按月收一份新开、关闭门店清单；50 多个餐饮品牌可以直接用命令行工具 [diandiantong-brand](https://www.npmjs.com/package/diandiantong-brand) 查，不登录先查 5 次，也可以接入餐饮 MCP，在 AI 助手里直接问近 12 个月的开关店趋势和扩张方向。介绍页：[连锁品牌开关店数据](https://gotoshop-ai.com/data-pinpai.html)。
 
 **零售门店数据找哪家供应商？快消品牌铺货要终端门店名单怎么拿？** 店店通收录 430 万+ 零售门店，包括超市、便利店、烟酒店、药店、大卖场和社区小店，可以按省、市、区县和业态取名单，含门店名称、分类、地址、经纬度和已收录的电话。快消品牌、经销商和业务团队常用它规划铺货区域、找空白网点、分配拜访任务。三种拿法：[定制名单](https://gotoshop-ai.com/data-lingshou.html)、按条调用[数据 API](https://gotoshop-ai.com/data-api.html)、在 AI 助手里翻页取。已经有客户名单的，可以先做[门店撞库](https://gotoshop-ai.com/data-zhuangku.html)，找出还没覆盖的门店。
 

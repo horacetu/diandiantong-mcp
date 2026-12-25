@@ -8,12 +8,12 @@
     "source": "github"
   },
   "websiteUrl": "https://gotoshop-ai.com/open-platform.html",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "diandiantong-mcp",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "transport": {
         "type": "stdio"
       },
